@@ -1,12 +1,3 @@
 {
-  "rewrites": [
-    {
-      "source": "/Images/:path*",
-      "destination": "/Presentation/Images/:path*"
-    },
-    {
-      "source": "/:path*",
-      "destination": "/Presentation/index.html"
-    }
-  ]
+  "cleanUrls": true
 }
